@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+google-cloud-vision
+google-api-python-client
+google-auth
+python-multipart
+pydantic
+opencv-python
+pillow
+fuzzywuzzy[speedup]
+python-Levenshtein
+python-dotenv
+requests
